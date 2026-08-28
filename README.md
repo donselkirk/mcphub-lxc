@@ -39,7 +39,7 @@ Run the beta installation command again from inside the MCPHub container. The he
 
 This repository is for beta testing. The scripts pass syntax and metadata validation, but a full installation still needs to be exercised on a real Proxmox VE host before submission to Community Scripts.
 
-Please report installation and update results in the repository issue tracker, including the Proxmox VE version, CPU architecture, and relevant service logs. Do not include passwords, tokens, or MCP server secrets.
+Please report installation and update results in [the dedicated beta-feedback issue](https://github.com/donselkirk/mcphub-lxc/issues/1), including the Proxmox VE version, CPU architecture, and relevant service logs. Do not include passwords, tokens, or MCP server secrets.
 
 ## Community submission layout
 
@@ -54,4 +54,3 @@ They follow the current ProxmoxVED bare-metal deployment conventions. The beta c
 ## License
 
 MIT
-

@@ -16,6 +16,7 @@ var_os="${var_os:-debian}"
 var_version="${var_version:-13}"
 #var_arm64="${var_arm64:-no}" # unset = ask the user; set yes/no only when verified
 var_unprivileged="${var_unprivileged:-1}"
+var_testurl="${var_testurl:-https://github.com/donselkirk/mcphub-lxc/issues/1}"
 
 header_info "$APP"
 variables
@@ -78,4 +79,3 @@ echo -e "${INFO}${YW}Access it using the following URL:${CL}"
 echo -e "${GATEWAY}${BGN}http://${IP}:3000${CL}"
 echo -e "${INFO}${YW}Username: ${BGN}admin${CL}"
 echo -e "${INFO}${YW}Password: ${BGN}${var_admin_pass}${CL}"
-
