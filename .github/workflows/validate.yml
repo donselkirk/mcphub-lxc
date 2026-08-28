@@ -1,0 +1,19 @@
+name: Validate helper scripts
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Bash syntax
+        run: bash -n ct/mcphub.sh install/mcphub-install.sh
+      - name: Validate metadata
+        run: jq empty json/mcphub.json
+

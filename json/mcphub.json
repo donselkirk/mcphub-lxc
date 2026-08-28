@@ -1,0 +1,57 @@
+{
+  "name": "MCPHub",
+  "slug": "mcphub",
+  "categories": [20],
+  "date_created": "2026-08-27",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 3000,
+  "documentation": "https://docs.mcphub.app/",
+  "website": "https://www.mcphub.app/",
+  "repository": "https://github.com/samanhappy/mcphub",
+  "platforms": ["pve"],
+  "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/mcphub.webp",
+  "description": "MCPHub centrally manages and orchestrates multiple Model Context Protocol servers behind unified, grouped, or individual HTTP endpoints. It includes a web dashboard, authentication, monitoring, and flexible routing for MCP clients.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/mcphub.sh",
+      "config_path": "/opt/mcphub/data/mcp_settings.json",
+      "resources": {
+        "cpu": 2,
+        "ram": 2048,
+        "hdd": 8,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "app_vars": [
+    {
+      "name": "var_admin_pass",
+      "label": "Admin Password",
+      "type": "password",
+      "secret": true
+    }
+  ],
+  "default_credentials": {
+    "username": "admin",
+    "password": null
+  },
+  "notes": [
+    {
+      "text": "A secure admin password is generated during installation unless one is supplied in advance. Save the password shown when installation completes.",
+      "type": "info"
+    },
+    {
+      "text": "MCPHub executes the MCP server commands you configure. Only add MCP servers and packages that you trust.",
+      "type": "warning"
+    },
+    {
+      "text": "Application data and MCP server configuration are stored in /opt/mcphub/data. Runtime settings are stored in /opt/mcphub/mcphub.env.",
+      "type": "info"
+    }
+  ]
+}
+

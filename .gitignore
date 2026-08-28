@@ -1,0 +1,4 @@
+*.log
+*.vars
+.DS_Store
+
